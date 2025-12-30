@@ -21,6 +21,7 @@ public class Signup  extends JFrame implements ActionListener
 
     JDateChooser dateChooser;
 
+
     Random ran=new Random();
     Long first4=(ran.nextLong()%9000L)+ 1000L;
     String first=" "+Math.abs(first4);
@@ -49,9 +50,9 @@ public class Signup  extends JFrame implements ActionListener
         label3.setBounds(290,90,600,30);
         add(label3);
 
-        JLabel labelName=new JLabel("Name :");
+        JLabel labelName=new JLabel("First Name :");
         labelName.setFont(new Font("Times New Roman",Font.BOLD,20));
-        labelName.setBounds(100,190,100,30);
+        labelName.setBounds(100,190,200,30);
         add(labelName);
 
         textName=new JTextField();
@@ -59,7 +60,7 @@ public class Signup  extends JFrame implements ActionListener
         textName.setBounds(300,190,400,30);
         add(textName);
 
-        JLabel labelFname=new JLabel("Father's Name :");
+        JLabel labelFname=new JLabel("Last Name :");
         labelFname.setFont(new Font("Times New Roman",Font.BOLD,20));
         labelFname.setBounds(100,240,200,30);
         add(labelFname);

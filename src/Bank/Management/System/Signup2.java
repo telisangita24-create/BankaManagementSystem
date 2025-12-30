@@ -160,14 +160,14 @@ public class Signup2 extends JFrame implements ActionListener
         buttonGroup1.add(e1);
         buttonGroup1.add(e2);
 
-        JLabel l12=new JLabel("Form No :");
+        JLabel l12=new JLabel("form no :");
         l12.setFont(new Font("Times New Roman",Font.BOLD,22));
-        l12.setBounds(700,10,100,30);
+        l12.setBounds(650,10,120,30);
         add(l12);
 
         JLabel l13=new JLabel(formno);
         l13.setFont(new Font("Times New Roman",Font.BOLD,14));
-        l13.setBounds(700,10,60,30);
+        l13.setBounds(780,10,100,30);
         add(l13);
 
         next=new JButton("Next");
